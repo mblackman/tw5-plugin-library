@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # Polls all repositories in plugins.json every 15 minutes for new GitHub Releases
-    - cron: "*/15 * * * *"
+    # Daily fallback poll at 06:00 UTC (immediate updates trigger via repository_dispatch)
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       force_rebuild:
@@ -38,16 +38,32 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "24"
+          cache: "npm"
 
-      - name: Install dependencies
-        run: npm install --no-audit --no-fund
-
-      - name: Fetch latest plugin releases and build library
-        id: sync
+      - name: Check for plugin release updates
+        id: check
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "push" ] || [ "${{ github.event_name }}" = "repository_dispatch" ] || [ "${{ inputs.force_rebuild }}" = "true" ]; then
+            echo "force_build=true" >> "$GITHUB_OUTPUT"
+            echo "updates_available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "force_build=false" >> "$GITHUB_OUTPUT"
+            node scripts/sync-and-build.js --check-only
+          fi
+
+      - name: Install dependencies
+        if: steps.check.outputs.force_build == 'true' || steps.check.outputs.updates_available == 'true'
+        run: npm ci --no-audit --no-fund
+
+      - name: Fetch latest plugin releases and build library
+        id: sync
+        if: steps.check.outputs.force_build == 'true' || steps.check.outputs.updates_available == 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ steps.check.outputs.force_build }}" = "true" ]; then
             node scripts/sync-and-build.js --force
           else
             node scripts/sync-and-build.js
@@ -60,6 +76,7 @@ jobs:
           fi
 
       - name: Commit updated plugins-lock.json if changed
+        if: steps.sync.outputs.should_deploy == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

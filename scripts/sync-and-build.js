@@ -748,6 +748,13 @@ async function main() {
 
   if (CHECK_ONLY) {
     console.log(`Check complete. Updates available: ${hasUpdates}`);
+    if (process.env.GITHUB_OUTPUT) {
+      await fs.appendFile(
+        process.env.GITHUB_OUTPUT,
+        `updates_available=${hasUpdates}\n`,
+        "utf8"
+      );
+    }
     process.exit(0);
   }
 
