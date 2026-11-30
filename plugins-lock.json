@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T14:41:40.892Z",
+  "updatedAt": "2026-11-30T17:40:07.774Z",
   "repositories": {
     "mblackman/tiddlywiki-slipstream": {
-      "releaseTag": "v0.9.1",
-      "publishedAt": "2026-11-03T04:43:11Z",
-      "fingerprint": "v0.9.1:704317648-2026-11-03T04:43:10Z"
+      "releaseTag": "v1.1.0",
+      "publishedAt": "2026-11-29T21:16:19Z",
+      "fingerprint": "v1.1.0:809917868-2026-11-29T21:16:18Z"
     },
     "mblackman/tiddlywiki-timelord": {
       "releaseTag": "v0.0.13",
@@ -42,9 +42,9 @@
       "fingerprint": "v0.2.2:804542094-2026-11-28T12:45:29Z"
     },
     "mblackman/tiddlypwa": {
-      "releaseTag": "v0.7.0",
-      "publishedAt": "2026-11-29T04:54:35Z",
-      "fingerprint": "v0.7.0:807149901-2026-11-29T04:54:35Z,807149891-2026-11-29T04:54:34Z"
+      "releaseTag": "v0.8.0",
+      "publishedAt": "2026-11-29T21:39:09Z",
+      "fingerprint": "v0.8.0:809983379-2026-11-29T21:39:08Z,809983380-2026-11-29T21:39:08Z"
     },
     "mblackman/tiddly-familiar": {
       "releaseTag": "v0.18.0",
