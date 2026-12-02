@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:40:07.774Z",
+  "updatedAt": "2026-12-02T00:38:16.195Z",
   "repositories": {
     "mblackman/tiddlywiki-slipstream": {
       "releaseTag": "v1.1.0",
@@ -37,9 +37,9 @@
       "fingerprint": "v0.21.1:704189403-2026-11-03T03:53:54Z"
     },
     "mblackman/tiddlywiki-mermaid": {
-      "releaseTag": "v0.2.2",
-      "publishedAt": "2026-11-28T12:45:30Z",
-      "fingerprint": "v0.2.2:804542094-2026-11-28T12:45:29Z"
+      "releaseTag": "v0.2.3",
+      "publishedAt": "2026-12-01T22:18:46Z",
+      "fingerprint": "v0.2.3:819483550-2026-12-01T22:18:46Z"
     },
     "mblackman/tiddlypwa": {
       "releaseTag": "v0.8.0",
