@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T12:00:49.141Z",
+  "updatedAt": "2026-12-21T13:44:02.615Z",
   "repositories": {
     "mblackman/tiddlywiki-slipstream": {
-      "releaseTag": "v1.1.1",
-      "publishedAt": "2026-12-16T19:13:23Z",
-      "fingerprint": "v1.1.1:892020734-2026-12-16T19:13:22Z"
+      "releaseTag": "v1.1.3",
+      "publishedAt": "2026-12-20T16:00:41Z",
+      "fingerprint": "v1.1.3:911405355-2026-12-20T16:00:40Z"
     },
     "mblackman/tiddlywiki-timelord": {
       "releaseTag": "v0.0.13",
