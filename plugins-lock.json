@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:44:02.615Z",
+  "updatedAt": "2026-12-23T12:50:46.612Z",
   "repositories": {
     "mblackman/tiddlywiki-slipstream": {
       "releaseTag": "v1.1.3",
@@ -12,9 +12,9 @@
       "fingerprint": "v0.0.13:670756949-2026-10-23T23:56:36Z"
     },
     "mblackman/tiddlywiki-media-importer": {
-      "releaseTag": "v0.6.3",
-      "publishedAt": "2026-11-13T20:47:52Z",
-      "fingerprint": "v0.6.3:745128384-2026-11-13T20:47:53Z"
+      "releaseTag": "v0.7.0",
+      "publishedAt": "2026-12-22T21:07:51Z",
+      "fingerprint": "v0.7.0:923946743-2026-12-22T21:07:52Z"
     },
     "mblackman/tiddlywiki-coffee-tracker": {
       "releaseTag": "v0.0.12",
@@ -22,9 +22,9 @@
       "fingerprint": "v0.0.12:679938665-2026-10-27T00:26:44Z"
     },
     "mblackman/tiddlywiki-journal": {
-      "releaseTag": "v0.5.1",
-      "publishedAt": "2026-10-27T15:02:43Z",
-      "fingerprint": "v0.5.1:681933254-2026-10-27T15:02:42Z"
+      "releaseTag": "v0.6.0",
+      "publishedAt": "2026-12-22T21:29:14Z",
+      "fingerprint": "v0.6.0:924037318-2026-12-22T21:29:13Z"
     },
     "mblackman/tiddlywiki-cookbook": {
       "releaseTag": "v0.2.0",
@@ -42,9 +42,9 @@
       "fingerprint": "v0.2.4:895363391-2026-12-17T10:48:42Z"
     },
     "mblackman/tiddlypwa": {
-      "releaseTag": "v0.8.0",
-      "publishedAt": "2026-11-29T21:39:09Z",
-      "fingerprint": "v0.8.0:809983379-2026-11-29T21:39:08Z,809983380-2026-11-29T21:39:08Z"
+      "releaseTag": "v0.9.1",
+      "publishedAt": "2026-12-23T05:06:03Z",
+      "fingerprint": "v0.9.1:925899399-2026-12-23T05:06:02Z,925899401-2026-12-23T05:06:02Z"
     },
     "mblackman/tiddly-familiar": {
       "releaseTag": "v0.18.0",
