@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:09:24.288Z",
+  "updatedAt": "2027-01-01T14:06:06.386Z",
   "repositories": {
     "mblackman/tiddlywiki-slipstream": {
       "releaseTag": "v1.2.0",
@@ -27,9 +27,9 @@
       "fingerprint": "v0.6.0:924037318-2026-12-22T21:29:13Z"
     },
     "mblackman/tiddlywiki-cookbook": {
-      "releaseTag": "v0.2.0",
-      "publishedAt": "2026-11-03T16:03:51Z",
-      "fingerprint": "v0.2.0:706201643-2026-11-03T16:03:50Z"
+      "releaseTag": "v0.3.0",
+      "publishedAt": "2027-01-01T00:05:24Z",
+      "fingerprint": "v0.3.0:980872648-2027-01-01T00:05:23Z"
     },
     "mblackman/Projectify": {
       "releaseTag": "v0.21.1",
